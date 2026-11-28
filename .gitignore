@@ -1,0 +1,11 @@
+node_modules/
+dist/
+backup*/
+.env
+.env.*
+!.env.example
+*.log
+.vscode/
+.idea/
+qa_*.png
+*.mp4
