@@ -12,8 +12,8 @@ import * as THREE from 'three'
 
 export const LARA_AVATAR_CONFIG = {
   // 1. Model asset paths
-  primaryModelPath: '/models/avatars/queen_lara.glb',
-  fallbackModelPath: '/models/avatars/creator.glb',
+  primaryModelPath: './models/avatars/queen_lara.glb',
+  fallbackModelPath: './models/avatars/creator.glb',
   isDedicatedModelAvailable: true,
   modelStatus: 'DEDICATED_REALISTIC_AVATAR',
   avatarOrigin: 'MetaPerson Creator',
@@ -25,7 +25,7 @@ export const LARA_AVATAR_CONFIG = {
 
   // 3. Animation source & clip mappings
   animations: {
-    source: '/models/animations/humanoid_animations.glb',
+    source: './models/animations/humanoid_animations.glb',
     clips: {
       idle: 'idle',
       walk: 'walk',

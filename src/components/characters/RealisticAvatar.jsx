@@ -10,8 +10,8 @@ import { interactionAudio } from '../../utils/interactionAudio'
 import { createAvatarAnimationController, loadMocapClip } from '../../utils/motionRetargeting'
 
 // Preload both creator and player GLTF models
-useGLTF.preload('/models/avatars/creator.glb')
-useGLTF.preload('/models/avatars/player.glb')
+useGLTF.preload('./models/avatars/creator.glb')
+useGLTF.preload('./models/avatars/player.glb')
 
 /**
  * Mathematically verified target local quaternions for natural relaxed human Idle pose.
@@ -173,7 +173,7 @@ function getContinuousFootTarget(cyclePhase, strideHalf, swingLift, stanceRatio,
  */
 export default function RealisticAvatar({
   avatarId = 'player', // 'player' | 'creator'
-  modelPath = '/models/avatars/player.glb',
+  modelPath = './models/avatars/player.glb',
   syncWithPlayer = true,
   position = [0, 0, 0],
   rotation = [0, 0, 0],

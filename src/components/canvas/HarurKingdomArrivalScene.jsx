@@ -153,7 +153,7 @@ export default function HarurKingdomArrivalScene() {
 
       {/* 5. Playable Realistic Avatar */}
       <RealisticAvatar
-        modelPath="./models/avatars/player.glb"
+        modelPath="../models/avatars/player.glb"
         role="player"
         avatarId="player"
         customizationKey="playerCustomization"

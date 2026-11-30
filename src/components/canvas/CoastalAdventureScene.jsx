@@ -666,7 +666,7 @@ export default function CoastalAdventureScene() {
       {/* 11. PLAYABLE REALISTIC AVATAR                                     */}
       {/* ================================================================= */}
       <RealisticAvatar
-        modelPath="./models/avatars/player.glb"
+        modelPath="../models/avatars/player.glb"
         role="player"
         avatarId="player"
         customizationKey="playerCustomization"

@@ -306,7 +306,7 @@ export default function CityScene() {
       {/* 9. Player Avatar (player.glb) */}
       <RealisticAvatar
         avatarId="player"
-        modelPath="/models/avatars/player.glb"
+        modelPath="./models/avatars/player.glb"
         syncWithPlayer={true}
       />
 
