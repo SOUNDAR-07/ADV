@@ -140,7 +140,7 @@ export default function WaterfallArrivalScene() {
 
       {/* 6. Playable Realistic Avatar */}
       <RealisticAvatar
-        modelPath="../models/avatars/player.glb"
+        modelPath="/ADV/models/avatars/player.glb"
         role="player"
         avatarId="player"
         customizationKey="playerCustomization"

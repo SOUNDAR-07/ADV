@@ -131,7 +131,7 @@ export default function ForestArrivalScene() {
       {/* 5. Player Avatar */}
       <RealisticAvatar
         avatarId="player"
-        modelPath="./models/avatars/player.glb"
+        modelPath="/ADV/models/avatars/player.glb"
         syncWithPlayer={true}
       />
     </group>

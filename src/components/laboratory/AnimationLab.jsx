@@ -196,7 +196,7 @@ export default function AnimationLab({ onClose }) {
               <group position={labAvatarMode === 'both' ? [-0.28, 0, 0] : [0, 0, 0]} rotation={[0, labAvatarMode === 'both' ? 1.57 : 0, 0]}>
                 <RealisticAvatar
                   avatarId="player"
-                  modelPath="./models/avatars/player.glb"
+                  modelPath="/ADV/models/avatars/player.glb"
                   syncWithPlayer={false}
                   position={[0, 0, 0]}
                   rotation={[0, 0, 0]}
@@ -211,7 +211,7 @@ export default function AnimationLab({ onClose }) {
               <group position={labAvatarMode === 'both' ? [0.28, 0, 0] : [0, 0, 0]} rotation={[0, labAvatarMode === 'both' ? -1.57 : 0, 0]}>
                 <RealisticAvatar
                   avatarId="creator"
-                  modelPath="./models/avatars/creator.glb"
+                  modelPath="/ADV/models/avatars/creator.glb"
                   syncWithPlayer={false}
                   position={[0, 0, 0]}
                   rotation={[0, 0, 0]}

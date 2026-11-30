@@ -531,7 +531,7 @@ export default function ForestWolf({ position = [-7.0, 0, 43.0], onTrustEarned }
       <AnimalRenderer
         type="wolf"
         mode="AUTO"
-        modelPath="../models/animals/wolf/wolf.glb"
+        modelPath="/ADV/models/animals/wolf/wolf.glb"
         currentState={wolfState}
         proceduralMesh={organicWolfProceduralMesh}
       />

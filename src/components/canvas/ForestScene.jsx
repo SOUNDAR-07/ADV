@@ -372,7 +372,7 @@ export default function ForestScene() {
 
       {/* 7. PLAYER REALISTIC AVATAR */}
       <RealisticAvatar
-        modelPath="../models/avatars/player.glb"
+        modelPath="/ADV/models/avatars/player.glb"
         role="player"
         avatarId="player"
         customizationKey="playerCustomization"

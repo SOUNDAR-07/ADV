@@ -265,7 +265,7 @@ export default function HarurKingdomScene() {
 
       {/* 2. Playable Birthday Hero Avatar (player.glb) */}
       <RealisticAvatar
-        modelPath="../models/avatars/player.glb"
+        modelPath="/ADV/models/avatars/player.glb"
         role="player"
         avatarId="player"
         customizationKey="playerCustomization"
@@ -280,7 +280,7 @@ export default function HarurKingdomScene() {
       {/* 4. Dedicated Stationary Host Avatar (creator.glb) permanently on stage near rear wall */}
       <RealisticAvatar
         avatarId="creator"
-        modelPath="./models/avatars/creator.glb"
+        modelPath="/ADV/models/avatars/creator.glb"
         role="creator"
         customizationKey="creatorCustomization"
         syncWithPlayer={true}

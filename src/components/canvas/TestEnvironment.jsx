@@ -724,7 +724,7 @@ function AvatarPlaceholders() {
       >
         <RealisticAvatar
           avatarId="player"
-          modelPath="./models/avatars/player.glb"
+          modelPath="/ADV/models/avatars/player.glb"
           syncWithPlayer={true}
         />
       </Suspense>
@@ -741,7 +741,7 @@ function AvatarPlaceholders() {
         >
           <RealisticAvatar
             avatarId="creator"
-            modelPath="./models/avatars/creator.glb"
+            modelPath="/ADV/models/avatars/creator.glb"
             syncWithPlayer={true}
           />
         </Suspense>

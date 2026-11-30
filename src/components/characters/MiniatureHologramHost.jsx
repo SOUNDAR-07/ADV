@@ -23,7 +23,7 @@ export default function MiniatureHologramHost({
   isActive = true,
   dialogueText = ''
 }) {
-  const gltf = useGLTF('./models/avatars/creator.glb')
+  const gltf = useGLTF('/ADV/models/avatars/creator.glb')
   const hostGroupRef = useRef()
   const avatarCloneRef = useRef()
   const ringsRef = useRef()
@@ -195,4 +195,4 @@ export default function MiniatureHologramHost({
 }
 
 // Preload creator GLTF model
-useGLTF.preload('./models/avatars/creator.glb')
+useGLTF.preload('/ADV/models/avatars/creator.glb')

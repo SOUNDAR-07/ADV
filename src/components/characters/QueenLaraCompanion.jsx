@@ -3,12 +3,12 @@
  * 
  * Features:
  * 1. Dedicated MetaPerson Female Avatar Integration:
- *    - Loads ./models/avatars/queen_lara.glb directly.
+ *    - Loads /ADV/models/avatars/queen_lara.glb directly.
  *    - 100% preserves authentic face, haircut, glasses, earrings, skin tone,
  *      and tailored black suit costume without artificial overrides.
  *    - All temporary procedural princess meshes, hair caps, and gown skirts removed.
  * 2. Skeletal Locomotion & T-Pose Elimination:
- *    - Bound to ./models/animations/humanoid_animations.glb via useAnimations.
+ *    - Bound to /ADV/models/animations/humanoid_animations.glb via useAnimations.
  *    - Seamless crossfade between Idle, Walk (1.4–3.2 m/s), and Run catch-up (4.6 m/s).
  *    - Enforces resting pose quaternions on LeftArm, RightArm, LeftForeArm, RightForeArm
  *      so arms rest naturally along the black suit jacket — ZERO horizontal T-pose.

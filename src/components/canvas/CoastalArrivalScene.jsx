@@ -121,7 +121,7 @@ export default function CoastalArrivalScene() {
 
       {/* 6. Realistic Player Avatar */}
       <RealisticAvatar
-        modelPath="../models/avatars/player.glb"
+        modelPath="/ADV/models/avatars/player.glb"
         role="player"
         avatarId="player"
         customizationKey="playerCustomization"

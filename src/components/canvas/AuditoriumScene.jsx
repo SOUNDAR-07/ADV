@@ -466,7 +466,7 @@ export default function AuditoriumScene() {
       {/* 4. Player Avatar (player.glb) */}
       <RealisticAvatar
         avatarId="player"
-        modelPath="./models/avatars/player.glb"
+        modelPath="/ADV/models/avatars/player.glb"
         syncWithPlayer={true}
       />
 
@@ -480,7 +480,7 @@ export default function AuditoriumScene() {
         >
           <RealisticAvatar
             avatarId="creator"
-            modelPath="./models/avatars/creator.glb"
+            modelPath="/ADV/models/avatars/creator.glb"
             syncWithPlayer={true}
           />
         </group>
