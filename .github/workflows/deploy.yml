@@ -21,24 +21,6 @@ jobs:
           node-version: '24'
 
       - run: npm ci
-      - name: Fix asset paths
-        run: |
-          python - <<'PY'
-          from pathlib import Path
-          import re
-
-          for p in Path('src').rglob('*'):
-              if p.suffix in ('.js', '.jsx', '.ts', '.tsx', '.css'):
-                  old = p.read_text(encoding='utf-8')
-                  new = re.sub(
-                      r'(?<![\w/])/(models|textures|audio|images|photos|assets)/',
-                      r'/ADV/\1/',
-                      old
-                  )
-                  if old != new:
-                      p.write_text(new, encoding='utf-8')
-                      print('Fixed:', p)
-          PY
 
       - run: npm run build -- --base=/ADV/
 
